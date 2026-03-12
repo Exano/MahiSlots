@@ -1,0 +1,63 @@
+.ledger-history {
+  max-height: 300px;
+  overflow-y: auto;
+}
+
+.ledger-title {
+  color: #888;
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  margin: 0 0 0.5rem;
+}
+
+.ledger-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+}
+
+.ledger-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.35rem 0.6rem;
+  background: rgba(255, 255, 255, 0.02);
+  border-radius: 0.25rem;
+  font-size: 0.75rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.ledger-item.credit {
+  border-left: 2px solid #00ff88;
+}
+
+.ledger-item.debit {
+  border-left: 2px solid #ff6666;
+}
+
+.ledger-event {
+  color: #aaa;
+  min-width: 80px;
+}
+
+.ledger-amount {
+  font-weight: 600;
+  min-width: 60px;
+  text-align: right;
+}
+
+.ledger-item.credit .ledger-amount {
+  color: #00ff88;
+}
+
+.ledger-item.debit .ledger-amount {
+  color: #ff6666;
+}
+
+.ledger-balance {
+  color: #666;
+  min-width: 60px;
+  text-align: right;
+  font-size: 0.7rem;
+}

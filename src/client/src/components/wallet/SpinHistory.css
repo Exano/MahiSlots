@@ -1,0 +1,81 @@
+.spin-history {
+  max-height: 300px;
+  overflow-y: auto;
+}
+
+.history-title {
+  color: #888;
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  margin: 0 0 0.5rem;
+}
+
+.history-empty {
+  color: #555;
+  font-size: 0.85rem;
+  text-align: center;
+  padding: 1rem;
+}
+
+.history-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.history-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.4rem 0.75rem;
+  background: rgba(255, 255, 255, 0.03);
+  border-radius: 0.3rem;
+  font-size: 0.8rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.history-item.win {
+  border-left: 2px solid #00ff88;
+}
+
+.history-item.loss {
+  border-left: 2px solid #444;
+}
+
+.history-wager {
+  color: #ff6666;
+  min-width: 60px;
+}
+
+.history-result {
+  color: #00ff88;
+  font-weight: 600;
+  min-width: 60px;
+  text-align: right;
+}
+
+.history-item.loss .history-result {
+  color: #555;
+}
+
+.history-time {
+  color: #555;
+  font-size: 0.7rem;
+}
+
+.load-more-btn {
+  width: 100%;
+  padding: 0.5rem;
+  margin-top: 0.5rem;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 0.3rem;
+  color: #888;
+  cursor: pointer;
+  font-size: 0.8rem;
+}
+
+.load-more-btn:hover:not(:disabled) {
+  background: rgba(255, 255, 255, 0.1);
+}

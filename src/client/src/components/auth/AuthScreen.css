@@ -1,0 +1,64 @@
+.auth-screen {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #0a0a1a 0%, #1a0a2e 50%, #0a0a1a 100%);
+}
+
+.auth-card {
+  text-align: center;
+  padding: 3rem 2.5rem;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 215, 0, 0.2);
+  border-radius: 1.5rem;
+  backdrop-filter: blur(20px);
+  max-width: 420px;
+  width: 90%;
+}
+
+.auth-title {
+  font-size: 3rem;
+  margin: 0 0 0.5rem;
+  letter-spacing: 2px;
+}
+
+.title-mahi {
+  color: #ffd700;
+  font-weight: 800;
+}
+
+.title-slots {
+  color: #fff;
+  font-weight: 300;
+}
+
+.auth-subtitle {
+  color: #aaa;
+  margin: 0 0 2rem;
+  font-size: 1rem;
+}
+
+.google-btn-container {
+  display: flex;
+  justify-content: center;
+  margin: 1.5rem 0;
+}
+
+.auth-loading {
+  color: #ffd700;
+  padding: 1rem;
+  font-size: 1.1rem;
+}
+
+.auth-error {
+  color: #ff4444;
+  margin-top: 1rem;
+  font-size: 0.9rem;
+}
+
+.auth-disclaimer {
+  color: #666;
+  font-size: 0.75rem;
+  margin-top: 2rem;
+}
